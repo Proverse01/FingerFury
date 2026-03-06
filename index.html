@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FingerFury</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700;900&display=swap">
+</head>
+<body>
+    <div class="mobile-warning">
+    <div class="mobile-warning-content">
+        <div class="mobile-icon">📱</div>
+        <h2>Desktop Only</h2>
+        <p>FingerFury is best experienced on a desktop or laptop keyboard.</p>
+        <p>Please enable <strong>Desktop Mode</strong> in your browser settings or switch to a computer for the best experience.</p>
+        <div class="mobile-steps">
+            <p>🤖 <strong>Android:</strong> Tap the 3 dots menu → Enable Desktop Site</p>
+            <p>🍎 <strong>iPhone:</strong> Tap the AA icon → Request Desktop Website</p>
+        </div>
+    </div>
+</div>
+    <img src="FingerFury Logo.png" alt="FF logo" class="logo">
+    <div class="credit">Designed by <span class="brand">ProVerse</span></div>
+    <div class="container">
+        <h1>⚡ FingerFury</h1>
+
+        <div class="stats">
+            <div class="highscore-box">
+    <div class="highscore-title">🏆 High Score</div>
+    <div class="highscore-stats">
+        <span>💨 WPM: <strong id="hs-wpm">-</strong></span>
+        <span>⏱️ Time: <strong id="hs-time">-</strong>s</span>
+        <span>🎯 Accuracy: <strong id="hs-accuracy">-</strong>%</span>
+    </div>
+</div>
+
+            <div class="stat-box">
+                <span id="timer">60</span>
+                <label>Seconds</label>
+            </div>
+            <div class="stat-box">
+                <span id="wpm">0</span>
+                <label>WPM</label>
+            </div>
+            <div class="stat-box">
+                <span id="accuracy">100</span>
+                <label>Accuracy %</label>
+            </div>
+        </div>
+        <div id="quote-display"></div>
+        <textarea id="quote-input" placeholder="Start typing here to begin..."></textarea>
+        <button id="restart-btn">Restart</button>
+        <div id="result" class="result-box">
+    <h2 id="result-title"></h2>
+    <p id="result-message"></p>
+    <div class="result-stats">
+        <span>⏱️ Time: <strong id="result-time"></strong>s</span>
+        <span>💨 WPM: <strong id="result-wpm"></strong></span>
+        <span>🎯 Accuracy: <strong id="result-accuracy"></strong>%</span>
+    </div>
+</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
